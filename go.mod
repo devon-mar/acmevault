@@ -1,12 +1,12 @@
 module github.com/devon-mar/acmevault
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/devon-mar/pkiutil v0.0.0-20250209022220-e98cf05e8783
 	github.com/go-acme/lego/v4 v4.35.2
 	github.com/hashicorp/vault/api v1.23.0
-	software.sslmate.com/src/go-pkcs12 v0.7.3
+	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
 
 require (
